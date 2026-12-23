@@ -1,2 +1,0 @@
-git remote add me50 https://github.com/me50/uu6650293-prog.git
-git push me50 HEAD:cs50/problems/2022/python/project --force
