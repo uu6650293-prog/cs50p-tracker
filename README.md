@@ -1,13 +1,26 @@
 # Study & Typing Progress Tracker
 
-A CLI Python utility built for CS50P to track study scores and typing speeds (WPM) in a local CSV file (`records.csv`), compute averages, and check progress against a target benchmark.
+#### Video Demo: https://youtu.be/YOUR_VIDEO_ID_HERE
 
-## Features
-- Add and validate score/WPM entries
-- Persist records to CSV
-- View all saved sessions
-- Calculate averages and check target thresholds (default: `50.0`)
+#### Description:
+Study & Typing Progress Tracker is a command-line Python application created as my final project for CS50's Introduction to Programming with Python (CS50P). It lets users log study scores and typing speed records (WPM), view all saved entries, and check a summary against target benchmarks through an interactive menu with options to add records, view all records, view a summary and target check, or exit.
 
-## Run the Program
-```bash
+The codebase separates the interactive entry point in project.py from reusable helper functions so persistence, calculations, and formatting can be verified directly with pytest. Unit tests in test_project.py cover the non-main functions in project.py, while README.md documents how the project is structured, installed, run, and tested.
+
+#### Repository Structure:
+- project.py: Implements main() and the core helper functions for recording, loading, summarizing, and checking targets.
+- test_project.py: Contains pytest unit tests for the functions in project.py.
+- README.md: Explains the project's purpose, architecture, setup, and usage.
+
+#### Installation & Usage:
+Install pytest if it is not already installed:
+
+pip install pytest
+
+Run the tracker:
+
 python project.py
+
+Run the unit tests:
+
+pytest
